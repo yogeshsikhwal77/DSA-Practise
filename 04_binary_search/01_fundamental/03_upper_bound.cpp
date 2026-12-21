@@ -7,7 +7,7 @@ public:
         int ans = n;
 
         while(low<=high){
-            int mid = (high+low)/2;
+            int mid = low + (high-low)/2;
 
             if(nums[mid]>x){
                 ans = mid;
